@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:39:39.355Z",
+  "generatedAt": "2026-12-18T01:56:13.518Z",
   "timezone": "Asia/Dubai",
   "historyDays": 45,
   "monitors": [
@@ -12,15 +12,15 @@
       },
       "url": "https://svuis.svuonline.org/SVUIS/index.php",
       "currentStatus": "success",
-      "uptimePercent": 99.24,
-      "uptimeLabel": "99.24%",
+      "uptimePercent": 99.16,
+      "uptimeLabel": "99.16%",
       "latest": {
         "id": "svuis",
         "url": "https://svuis.svuonline.org/SVUIS/index.php",
-        "checkedAt": "2026-12-17T22:39:36.284Z",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
         "ok": true,
         "status": 200,
-        "latencyMs": 1049,
+        "latencyMs": 1551,
         "attempt": 1
       },
       "daily": [
@@ -845,19 +845,67 @@
           "bar": [
             {
               "status": "success",
-              "height": 100
+              "height": 87.5
+            },
+            {
+              "status": "error",
+              "height": 12.5
             }
           ],
           "card": [
             {
               "status": "success",
-              "value": "24h"
+              "value": "21h"
+            },
+            {
+              "status": "error",
+              "value": "3h"
             }
           ],
-          "events": []
+          "events": [
+            {
+              "id": 812377749,
+              "name": "SVUIS outage",
+              "type": "incident",
+              "from": "2026-12-18T00:40:55.828Z",
+              "to": "2026-12-18T01:40:54.601Z"
+            }
+          ]
         }
       ],
       "incidents": [
+        {
+          "id": 812377749,
+          "monitorId": "svuis",
+          "title": {
+            "en": "SVUIS outage",
+            "ar": "انقطاع نظام معلومات الطلاب"
+          },
+          "affected": {
+            "en": "SVUIS",
+            "ar": "نظام معلومات الطلاب"
+          },
+          "startedAt": "2026-12-18T00:40:55.828Z",
+          "resolvedAt": "2026-12-18T01:40:54.601Z",
+          "updates": [
+            {
+              "status": "investigating",
+              "date": "2026-12-18T00:40:55.828Z",
+              "message": {
+                "en": "SVUIS did not respond successfully.",
+                "ar": "لم يستجب نظام معلومات الطلاب بنجاح."
+              }
+            },
+            {
+              "status": "resolved",
+              "date": "2026-12-18T01:40:54.601Z",
+              "message": {
+                "en": "SVUIS recovered on the next successful check.",
+                "ar": "عاد نظام معلومات الطلاب للعمل في الفحص الناجح التالي."
+              }
+            }
+          ]
+        },
         {
           "id": 1946289392,
           "monitorId": "svuis",
@@ -1097,10 +1145,10 @@
       "latest": {
         "id": "lms",
         "url": "https://lms.svuonline.org/login/index.php",
-        "checkedAt": "2026-12-17T22:39:36.284Z",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
         "ok": true,
         "status": 200,
-        "latencyMs": 1064,
+        "latencyMs": 1137,
         "attempt": 1
       },
       "daily": [
@@ -2024,10 +2072,10 @@
       "latest": {
         "id": "mail",
         "url": "https://mail.svuonline.org/",
-        "checkedAt": "2026-12-17T22:39:36.284Z",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
         "ok": true,
         "status": 200,
-        "latencyMs": 3034,
+        "latencyMs": 1512,
         "attempt": 1
       },
       "daily": [
@@ -2767,10 +2815,10 @@
       "latest": {
         "id": "website",
         "url": "https://svuonline.org/",
-        "checkedAt": "2026-12-17T22:39:36.284Z",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
         "ok": true,
         "status": 200,
-        "latencyMs": 1172,
+        "latencyMs": 1267,
         "attempt": 1
       },
       "daily": [
@@ -3510,10 +3558,10 @@
       "latest": {
         "id": "requests",
         "url": "https://requestsystem.svuonline.org/",
-        "checkedAt": "2026-12-17T22:39:36.284Z",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
         "ok": true,
         "status": 200,
-        "latencyMs": 1509,
+        "latencyMs": 1644,
         "attempt": 1
       },
       "daily": [
@@ -4242,6 +4290,38 @@
     }
   ],
   "incidents": [
+    {
+      "id": 812377749,
+      "monitorId": "svuis",
+      "title": {
+        "en": "SVUIS outage",
+        "ar": "انقطاع نظام معلومات الطلاب"
+      },
+      "affected": {
+        "en": "SVUIS",
+        "ar": "نظام معلومات الطلاب"
+      },
+      "startedAt": "2026-12-18T00:40:55.828Z",
+      "resolvedAt": "2026-12-18T01:40:54.601Z",
+      "updates": [
+        {
+          "status": "investigating",
+          "date": "2026-12-18T00:40:55.828Z",
+          "message": {
+            "en": "SVUIS did not respond successfully.",
+            "ar": "لم يستجب نظام معلومات الطلاب بنجاح."
+          }
+        },
+        {
+          "status": "resolved",
+          "date": "2026-12-18T01:40:54.601Z",
+          "message": {
+            "en": "SVUIS recovered on the next successful check.",
+            "ar": "عاد نظام معلومات الطلاب للعمل في الفحص الناجح التالي."
+          }
+        }
+      ]
+    },
     {
       "id": 1946289392,
       "monitorId": "svuis",
@@ -15279,6 +15359,52 @@
         "status": 200,
         "latencyMs": 1049,
         "attempt": 1
+      },
+      {
+        "id": "svuis",
+        "url": "https://svuis.svuonline.org/SVUIS/index.php",
+        "checkedAt": "2026-12-17T22:40:54.740Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1780,
+        "attempt": 1
+      },
+      {
+        "id": "svuis",
+        "url": "https://svuis.svuonline.org/SVUIS/index.php",
+        "checkedAt": "2026-12-17T23:40:54.721Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1880,
+        "attempt": 1
+      },
+      {
+        "id": "svuis",
+        "url": "https://svuis.svuonline.org/SVUIS/index.php",
+        "checkedAt": "2026-12-18T00:40:55.828Z",
+        "ok": false,
+        "status": null,
+        "latencyMs": 10000,
+        "attempt": 2,
+        "error": "Request timed out after 10000 ms"
+      },
+      {
+        "id": "svuis",
+        "url": "https://svuis.svuonline.org/SVUIS/index.php",
+        "checkedAt": "2026-12-18T01:40:54.601Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1656,
+        "attempt": 1
+      },
+      {
+        "id": "svuis",
+        "url": "https://svuis.svuonline.org/SVUIS/index.php",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1551,
+        "attempt": 1
       }
     ],
     "lms": [
@@ -25957,6 +26083,51 @@
         "status": 200,
         "latencyMs": 1064,
         "attempt": 1
+      },
+      {
+        "id": "lms",
+        "url": "https://lms.svuonline.org/login/index.php",
+        "checkedAt": "2026-12-17T22:40:54.740Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1125,
+        "attempt": 1
+      },
+      {
+        "id": "lms",
+        "url": "https://lms.svuonline.org/login/index.php",
+        "checkedAt": "2026-12-17T23:40:54.721Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1330,
+        "attempt": 1
+      },
+      {
+        "id": "lms",
+        "url": "https://lms.svuonline.org/login/index.php",
+        "checkedAt": "2026-12-18T00:40:55.828Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1169,
+        "attempt": 1
+      },
+      {
+        "id": "lms",
+        "url": "https://lms.svuonline.org/login/index.php",
+        "checkedAt": "2026-12-18T01:40:54.601Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1765,
+        "attempt": 1
+      },
+      {
+        "id": "lms",
+        "url": "https://lms.svuonline.org/login/index.php",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1137,
+        "attempt": 1
       }
     ],
     "mail": [
@@ -36632,6 +36803,51 @@
         "ok": true,
         "status": 200,
         "latencyMs": 3034,
+        "attempt": 1
+      },
+      {
+        "id": "mail",
+        "url": "https://mail.svuonline.org/",
+        "checkedAt": "2026-12-17T22:40:54.740Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1588,
+        "attempt": 1
+      },
+      {
+        "id": "mail",
+        "url": "https://mail.svuonline.org/",
+        "checkedAt": "2026-12-17T23:40:54.721Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1535,
+        "attempt": 1
+      },
+      {
+        "id": "mail",
+        "url": "https://mail.svuonline.org/",
+        "checkedAt": "2026-12-18T00:40:55.828Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1431,
+        "attempt": 1
+      },
+      {
+        "id": "mail",
+        "url": "https://mail.svuonline.org/",
+        "checkedAt": "2026-12-18T01:40:54.601Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1886,
+        "attempt": 1
+      },
+      {
+        "id": "mail",
+        "url": "https://mail.svuonline.org/",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1512,
         "attempt": 1
       }
     ],
@@ -47309,6 +47525,51 @@
         "status": 200,
         "latencyMs": 1172,
         "attempt": 1
+      },
+      {
+        "id": "website",
+        "url": "https://svuonline.org/",
+        "checkedAt": "2026-12-17T22:40:54.740Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1128,
+        "attempt": 1
+      },
+      {
+        "id": "website",
+        "url": "https://svuonline.org/",
+        "checkedAt": "2026-12-17T23:40:54.721Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 965,
+        "attempt": 1
+      },
+      {
+        "id": "website",
+        "url": "https://svuonline.org/",
+        "checkedAt": "2026-12-18T00:40:55.828Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1088,
+        "attempt": 1
+      },
+      {
+        "id": "website",
+        "url": "https://svuonline.org/",
+        "checkedAt": "2026-12-18T01:40:54.601Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 748,
+        "attempt": 1
+      },
+      {
+        "id": "website",
+        "url": "https://svuonline.org/",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1267,
+        "attempt": 1
       }
     ],
     "requests": [
@@ -57984,6 +58245,51 @@
         "ok": true,
         "status": 200,
         "latencyMs": 1509,
+        "attempt": 1
+      },
+      {
+        "id": "requests",
+        "url": "https://requestsystem.svuonline.org/",
+        "checkedAt": "2026-12-17T22:40:54.740Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1454,
+        "attempt": 1
+      },
+      {
+        "id": "requests",
+        "url": "https://requestsystem.svuonline.org/",
+        "checkedAt": "2026-12-17T23:40:54.721Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1678,
+        "attempt": 1
+      },
+      {
+        "id": "requests",
+        "url": "https://requestsystem.svuonline.org/",
+        "checkedAt": "2026-12-18T00:40:55.828Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1501,
+        "attempt": 1
+      },
+      {
+        "id": "requests",
+        "url": "https://requestsystem.svuonline.org/",
+        "checkedAt": "2026-12-18T01:40:54.601Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 2328,
+        "attempt": 1
+      },
+      {
+        "id": "requests",
+        "url": "https://requestsystem.svuonline.org/",
+        "checkedAt": "2026-12-18T01:56:11.835Z",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 1644,
         "attempt": 1
       }
     ]
